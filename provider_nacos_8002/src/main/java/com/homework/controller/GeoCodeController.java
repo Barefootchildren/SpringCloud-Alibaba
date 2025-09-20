@@ -14,8 +14,9 @@ public class GeoCodeController {
     @Value("${server.port}")
     private String port;
 
-    @GetMapping("/list")
-    public Object list() {
+    @GetMapping
+    public Object list() throws InterruptedException {
+        //Thread.sleep(4000);
         return service.list();
     }
 

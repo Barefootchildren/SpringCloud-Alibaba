@@ -15,6 +15,8 @@ spring:
         password: nacos
         username: nacos
         ephemeral: false
+       # namespace: 1849a19c-ca38-4c3b-ba71-9fde8198e7ec
+        #group: dev
 mybatis-plus:
   configuration:
     log-impl: org.apache.ibatis.logging.stdout.StdOutImpl

@@ -1,0 +1,20 @@
+server:
+ port: 7001
+spring:
+ application:
+  name: nacos-config
+ cloud:
+  nacos:
+   config:
+    server-addr: localhost:8848
+    username: nacos
+    password: nacos
+    namespace: 3439f716-02b4-47ea-b618-cd04760ba726
+#老版本中，需要指定，默认使用properties，新版本可以不需要指定
+    file-extension: yml
+    group: GROUP_TEST
+  #下面的配置必须要有
+ config:
+  import:
+    - optional:nacos:${spring.application.name}-second.${spring.cloud.nacos.config.file-extension}
+    - optional:nacos:${spring.application.name}.${spring.cloud.nacos.config.file-extension}

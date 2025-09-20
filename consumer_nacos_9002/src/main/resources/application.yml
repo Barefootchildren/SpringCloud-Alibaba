@@ -7,6 +7,9 @@ spring:
   cloud:
     nacos:
       discovery:
-        server-addr: localhost:8848
+        server-addr: localhost:8858,localhost:8868,localhost:8878
         password: nacos
         username: nacos
+        enabled: true
+        #namespace: 1849a19c-ca38-4c3b-ba71-9fde8198e7ec
+        #group: dev
