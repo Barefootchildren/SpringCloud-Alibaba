@@ -19,6 +19,7 @@
         <module>consumer_nacos_9002</module>
         <module>consumer_nacos_OpenFeign_9004</module>
         <module>consumer_sentinel_9005</module>
+        <module>consumer_sentinel_nacos_9006</module>
         <module>provider_nacos_8002</module>
         <module>nacos_config</module>
         <module>consumer_nacos_config_9003</module>

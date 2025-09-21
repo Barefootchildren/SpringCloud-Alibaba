@@ -18,3 +18,7 @@ spring:
         port: 8719
         dashboard: localhost:8080
       eager: true
+      web-context-unify: false
+feign:
+  sentinel:
+    enabled: true

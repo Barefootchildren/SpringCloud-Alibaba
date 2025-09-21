@@ -36,6 +36,8 @@ public class GeoCodeController {
     }
     @GetMapping("{id}")
     public String getById(@PathVariable Integer id) {
+        int[] a=new int[10];
+        a[10]=1;
         return service.getById(id)+" from port:"+port;
     }
 }

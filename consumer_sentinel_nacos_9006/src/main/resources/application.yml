@@ -1,0 +1,34 @@
+server:
+  port: 9006
+
+spring:
+  application:
+    name: consumer-sentinel-nacos
+  cloud:
+    nacos:
+      discovery:
+        server-addr: localhost:8848
+        password: nacos
+        username: nacos
+        enabled: true
+        #namespace: 1849a19c-ca38-4c3b-ba71-9fde8198e7ec
+        #group: dev
+    sentinel:
+      transport:
+        port: 8719
+        dashboard: localhost:8080
+      eager: true
+      web-context-unify: false
+      datasource:
+        flowRules:
+          nacos:
+            server-addr: localhost:8848
+            username: nacos
+            password: nacos
+            data-type: json
+            rule-type: flow
+            data-id: ${spring.application.name}-flow-rules
+            group-id: SENTINEL_GROUP
+feign:
+  sentinel:
+    enabled: true
