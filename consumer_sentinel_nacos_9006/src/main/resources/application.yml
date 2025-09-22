@@ -20,7 +20,7 @@ spring:
       eager: true
       web-context-unify: false
       datasource:
-        flowRules:
+        flowRules: # 自定义的数据源名称，可随意写
           nacos:
             server-addr: localhost:8848
             username: nacos
@@ -29,6 +29,47 @@ spring:
             rule-type: flow
             data-id: ${spring.application.name}-flow-rules
             group-id: SENTINEL_GROUP
+
+        degradeRules: # 自定义的数据源名称，可随意写
+          nacos:
+            server-addr: localhost:8848
+            username: nacos
+            password: nacos
+            data-type: json
+            rule-type: degrade
+            data-id: ${spring.application.name}-degrade-rules
+            group-id: SENTINEL_GROUP
+
+        systemRules: # 自定义的数据源名称，可随意写
+          nacos:
+            server-addr: localhost:8848
+            username: nacos
+            password: nacos
+            data-type: json
+            rule-type: system
+            data-id: ${spring.application.name}-system-rules
+            group-id: SENTINEL_GROUP
+
+        authorityRules: # 自定义的数据源名称，可随意写
+          nacos:
+            server-addr: localhost:8848
+            username: nacos
+            password: nacos
+            data-type: json
+            rule-type: authority
+            data-id: ${spring.application.name}-authority-rules
+            group-id: SENTINEL_GROUP
+
+        paramFlowRules: # 自定义的数据源名称，可随意写
+          nacos:
+            server-addr: localhost:8848
+            username: nacos
+            password: nacos
+            data-type: json
+            rule-type: param_flow
+            data-id: ${spring.application.name}-param-rules
+            group-id: SENTINEL_GROUP
+
 feign:
   sentinel:
     enabled: true

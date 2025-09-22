@@ -1,0 +1,21 @@
+server:
+  port: 7780
+
+spring:
+  application:
+    name: seata-business
+  cloud:
+    nacos:
+      discovery:
+        group: SEATA_GROUP
+        server-addr: localhost:8848
+        username: nacos
+        password: nacos
+
+seata:
+  tx-service-group: default_tx_group
+  service:
+    vgroup-mapping:
+      default_tx_group: default
+    grouplist:
+      default: 127.0.0.1:8091
