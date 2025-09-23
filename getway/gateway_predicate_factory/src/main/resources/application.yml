@@ -1,0 +1,29 @@
+
+
+spring:
+
+  application:
+    name: gateway_predicate_factory
+  cloud:
+      # nacos配置
+    nacos:
+      discovery:
+         server-addr: localhost:8848
+         username: nacos
+         password: nacos
+    gateway:
+      routes:
+        - id: after_route
+          uri: lb://consumer-service-nacos
+          predicates:
+            - Cookie=chocolate, ch.*p
+            #- After=2024-01-20T17:42:47.789-07:00[Asia/Shanghai]
+            #- Before=2026-01-20T17:42:47.789-07:00[Asia/Shanghai]
+            #- Between=2023-01-20T17:42:47.789-07:00[Asia/Shanghai],2026-05-20T17:42:47.789-07:00[Asia/Shanghai]
+          filters:
+            - StripPrefix=1
+
+
+
+server:
+  port: 7004

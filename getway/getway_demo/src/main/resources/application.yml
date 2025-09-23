@@ -1,0 +1,32 @@
+
+
+spring:
+  application:
+    name: gateway_demo
+  cloud:
+    gateway:
+      # ?? gateway ????
+      routes:
+        - id: sohu_route   # ???? ??????
+          uri: https://www.sohu.com   # ????
+          predicates:
+            - Path=/sohu   # ????
+          filters:
+            - StripPrefix=1   # ???????????? https://www.sohu.com/
+
+        - id: baidu_route
+          uri: https://www.baidu.com
+          predicates:
+            - Path=/baidu
+          filters:
+            - StripPrefix=1
+
+
+        - id: consumer_route #唯一标识 访问微服务
+          uri: http://localhost:9002 #路由地址 应该是使用nacos注册中心的服务地址
+          predicates:
+            - Path=/consumer/** #路由规则
+          filters:
+          - StripPrefix=1 #去掉前缀 去掉第一层路径
+server:
+  port: 7001
