@@ -17,6 +17,7 @@
         <module>getway_api</module>
         <module>getway_nacos_7003</module>
         <module>gateway_predicate_factory</module>
+        <module>gateway_filter_factory</module>
     </modules>
     <properties>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
