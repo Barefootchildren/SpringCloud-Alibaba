@@ -1,0 +1,780 @@
+INFO 2025-09-26 02:00:57.977 main SkyWalkingAgent : Skywalking agent transformer has installed. 
+INFO 2025-09-26 02:00:58.136 main Version : SkyWalking agent version: 9.1.0-bf18ab1 
+ERROR 2025-09-26 02:00:59.280 grpc-default-executor-1 EventReportServiceClient : Failed to report starting event. 
+org.apache.skywalking.apm.dependencies.io.grpc.StatusRuntimeException: UNAVAILABLE: io exception
+	at org.apache.skywalking.apm.dependencies.io.grpc.Status.asRuntimeException(Status.java:539)
+	at org.apache.skywalking.apm.dependencies.io.grpc.stub.ClientCalls$StreamObserverToCallListenerAdapter.onClose(ClientCalls.java:487)
+	at org.apache.skywalking.apm.dependencies.io.grpc.internal.DelayedClientCall$DelayedListener$3.run(DelayedClientCall.java:489)
+	at org.apache.skywalking.apm.dependencies.io.grpc.internal.DelayedClientCall$DelayedListener.delayOrExecute(DelayedClientCall.java:453)
+	at org.apache.skywalking.apm.dependencies.io.grpc.internal.DelayedClientCall$DelayedListener.onClose(DelayedClientCall.java:486)
+	at org.apache.skywalking.apm.dependencies.io.grpc.internal.ClientCallImpl.closeObserver(ClientCallImpl.java:576)
+	at org.apache.skywalking.apm.dependencies.io.grpc.internal.ClientCallImpl.access$300(ClientCallImpl.java:70)
+	at org.apache.skywalking.apm.dependencies.io.grpc.internal.ClientCallImpl$ClientStreamListenerImpl$1StreamClosed.runInternal(ClientCallImpl.java:757)
+	at org.apache.skywalking.apm.dependencies.io.grpc.internal.ClientCallImpl$ClientStreamListenerImpl$1StreamClosed.runInContext(ClientCallImpl.java:736)
+	at org.apache.skywalking.apm.dependencies.io.grpc.internal.ContextRunnable.run(ContextRunnable.java:37)
+	at org.apache.skywalking.apm.dependencies.io.grpc.internal.SerializingExecutor.run(SerializingExecutor.java:133)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+Caused by: org.apache.skywalking.apm.dependencies.io.netty.channel.AbstractChannel$AnnotatedConnectException: Connection refused: getsockopt: /127.0.0.1:11800
+Caused by: java.net.ConnectException: Connection refused: getsockopt
+	at java.base/sun.nio.ch.Net.pollConnect(Native Method)
+	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:672)
+	at java.base/sun.nio.ch.SocketChannelImpl.finishConnect(SocketChannelImpl.java:946)
+	at org.apache.skywalking.apm.dependencies.io.netty.channel.socket.nio.NioSocketChannel.doFinishConnect(NioSocketChannel.java:337)
+	at org.apache.skywalking.apm.dependencies.io.netty.channel.nio.AbstractNioChannel$AbstractNioUnsafe.finishConnect(AbstractNioChannel.java:334)
+	at org.apache.skywalking.apm.dependencies.io.netty.channel.nio.NioEventLoop.processSelectedKey(NioEventLoop.java:776)
+	at org.apache.skywalking.apm.dependencies.io.netty.channel.nio.NioEventLoop.processSelectedKeysOptimized(NioEventLoop.java:724)
+	at org.apache.skywalking.apm.dependencies.io.netty.channel.nio.NioEventLoop.processSelectedKeys(NioEventLoop.java:650)
+	at org.apache.skywalking.apm.dependencies.io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:562)
+	at org.apache.skywalking.apm.dependencies.io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:997)
+	at org.apache.skywalking.apm.dependencies.io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+	at org.apache.skywalking.apm.dependencies.io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+
+INFO 2025-09-26 02:01:00.098 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-activemq-5.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.098 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-aerospike-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.098 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-armeria-0.84.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.098 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-armeria-0.85.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.098 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-armeria-1.0.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.098 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-asynchttpclient-2.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.098 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-avro-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.098 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-canal-1.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.099 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-cassandra-java-driver-3.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.099 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-clickhouse-0.3.1-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.099 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-clickhouse-0.3.2.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.099 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-cxf-3.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.099 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-dubbo-2.7.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.099 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-dubbo-3.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.099 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-dubbo-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.099 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-elastic-job-2.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.099 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-elasticjob-3.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.099 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-elasticsearch-5.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.099 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-elasticsearch-6.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.099 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-elasticsearch-7.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.099 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-feign-default-http-9.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.099 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-finagle-6.25.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.099 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-grizzly-2.x-4.x-work-threadpool-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.099 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-grizzly-2.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.100 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-grpc-1.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.100 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-guava-eventbus-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.100 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-h2-1.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.100 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-hbase-1.x-2.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.100 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-hikaricp-3.x-4.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.100 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-httpasyncclient-4.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.100 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-httpclient-3.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.100 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-httpClient-4.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.100 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-httpclient-5.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.100 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-httpclient-commons-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.100 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-hutool-http-5.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.100 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-hystrix-1.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.100 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-impala-jdbc-2.6.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.101 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-influxdb-2.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.101 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-jdbc-commons-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.101 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-jersey-2.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.101 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-jersey-3.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.101 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-jetty-client-11.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.101 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-jetty-client-9.0-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.101 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-jetty-client-9.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.101 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-jetty-server-11.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.101 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-jetty-server-9.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.101 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-jetty-thread-pool-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.101 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-kafka-commons-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.101 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-kafka-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.101 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-kylin-jdbc-2.6.x-3.x-4.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.101 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-lettuce-5.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.102 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-light4j-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.102 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-mariadb-2.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.102 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-mongodb-2.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.102 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-mongodb-3.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.102 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-mongodb-4.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.102 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-mssql-commons-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.102 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-mssql-jdbc-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.102 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-mssql-jtds-1.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.102 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-mysql-5.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.102 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-mysql-6.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.102 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-mysql-8.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.102 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-mysql-commons-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.102 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-neo4j-4.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.102 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-netty-socketio-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.102 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-nutz-http-1.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.102 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-nutz-mvc-annotation-1.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.102 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-okhttp-3.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.103 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-okhttp-4.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.103 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-okhttp-common-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.103 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-play-2.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.103 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-postgresql-8.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.103 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-pulsar-2.2-2.7-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.103 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-pulsar-2.8.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.103 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-pulsar-common-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.103 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-quasar-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.103 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-rabbitmq-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.103 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-redisson-3.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.103 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-resttemplate-3.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.103 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-resttemplate-4.3.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.103 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-rocketmq-3.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.103 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-rocketmq-4.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.103 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-rocketMQ-5.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.104 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-rocketmq-client-java-5.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.104 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-servicecomb-java-chassis-2.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.104 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-sharding-sphere-3.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.104 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-sharding-sphere-4.1.0-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.104 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-shardingsphere-4.0.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.104 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-shardingsphere-5.0.0-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.104 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-solrj-7.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.104 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-spring-async-annotation-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.104 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-spring-cloud-feign-1.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.104 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-spring-cloud-feign-2.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.104 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-spring-concurrent-util-4.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.104 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-spring-core-patch-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.104 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-spring-kafka-1.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.105 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-spring-kafka-2.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.105 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-spring-scheduled-annotation-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.105 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-springmvc-annotation-3.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.105 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-springmvc-annotation-4.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.105 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-springmvc-annotation-5.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.105 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-springmvc-annotation-commons-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.105 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-spymemcached-2.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.105 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-struts2-2.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.105 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-tomcat-thread-pool-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.105 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-undertow-2.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.105 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-undertow-worker-thread-pool-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.105 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-vertx-core-3.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.105 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-vertx-core-4.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.106 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-xmemcached-2.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.106 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-xxl-job-2.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.106 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\baidu-brpc-3.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.106 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\baidu-brpc-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.106 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\dbcp-2.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.106 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\druid-1.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.106 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\dubbo-2.7.x-conflict-patch-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.106 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\dubbo-3.x-conflict-patch-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.106 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\dubbo-conflict-patch-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.106 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\elasticsearch-common-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.106 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\graphql-12.x-15.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.107 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\graphql-16plus-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.107 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\graphql-8.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.107 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\graphql-9.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.107 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\jedis-2.x-3.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.107 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\jedis-4.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.107 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\jsonrpc4j-1.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.107 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\micronaut-http-client-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.107 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\micronaut-http-server-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.107 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\motan-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.107 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\nats-2.14.x-2.15.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.107 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\okhttp-2.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.107 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\resteasy-server-3.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.107 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\resteasy-server-4.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.107 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\resteasy-server-6.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.107 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\resttemplate-commons-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.107 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\sofa-rpc-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.107 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\spring-commons-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.108 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\spring-webflux-5.x-webclient-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.108 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\thrift-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.108 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\tomcat-10x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.108 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\tomcat-7.x-8.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.108 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\websphere-liberty-23.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.108 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\activations\apm-toolkit-kafka-activation-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.108 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\activations\apm-toolkit-log4j-1.x-activation-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.108 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\activations\apm-toolkit-log4j-2.x-activation-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.108 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\activations\apm-toolkit-logback-1.x-activation-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.108 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\activations\apm-toolkit-logging-common-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.108 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\activations\apm-toolkit-meter-activation-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.108 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\activations\apm-toolkit-micrometer-activation-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.108 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\activations\apm-toolkit-opentracing-activation-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.108 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\activations\apm-toolkit-trace-activation-9.1.0.jar loaded. 
+INFO 2025-09-26 02:01:00.109 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\activations\apm-toolkit-webflux-activation-9.1.0.jar loaded. 
+WARN 2025-09-26 02:01:00.698 Thread-1 AbstractClassEnhancePluginDefine : enhance class org.springframework.web.client.RestTemplate by plugin org.apache.skywalking.apm.plugin.spring.resttemplate.sync.define.RestTemplateInstrumentation3x is not activated. Witness class org.springframework.web.context.support.ServletContextPropertyPlaceholderConfigurer does not exist. 
+WARN 2025-09-26 02:01:00.698 Thread-1 AbstractClassEnhancePluginDefine : enhance class org.springframework.web.client.RestTemplate by plugin org.apache.skywalking.apm.plugin.spring.resttemplate.sync.define.RestTemplateInstrumentation4x is not activated. Witness class org.springframework.remoting.httpinvoker.AbstractHttpInvokerRequestExecutor does not exist. 
+WARN 2025-09-26 02:01:00.841 main AbstractClassEnhancePluginDefine : enhance class com.coder.controller.OrderController by plugin org.apache.skywalking.apm.plugin.spring.mvc.v4.define.RestControllerInstrumentation is not activated. Witness class org.springframework.cache.interceptor.DefaultKeyGenerator does not exist. 
+WARN 2025-09-26 02:01:00.841 main AbstractClassEnhancePluginDefine : enhance class com.coder.controller.OrderController by plugin org.apache.skywalking.apm.plugin.spring.mvc.v4.define.RestControllerForLowVersionInstrumentation is not activated. Witness class org.springframework.cache.interceptor.DefaultKeyGenerator does not exist. 
+WARN 2025-09-26 02:01:00.841 main AbstractClassEnhancePluginDefine : enhance class com.coder.controller.OrderController by plugin org.apache.skywalking.apm.plugin.spring.mvc.v5.define.RestControllerInstrumentation is not activated. Witness class org.springframework.beans.annotation.AnnotationBeanUtils does not exist. 
+WARN 2025-09-26 02:01:00.841 main AbstractClassEnhancePluginDefine : enhance class com.coder.controller.OrderController by plugin org.apache.skywalking.apm.plugin.spring.mvc.v5.define.reactive.ReactiveRestControllerInstrumentation is not activated. Witness class org.springframework.beans.annotation.AnnotationBeanUtils does not exist. 
+WARN 2025-09-26 02:01:01.208 main AbstractClassEnhancePluginDefine : enhance class org.springframework.boot.autoconfigure.web.servlet.error.BasicErrorController by plugin org.apache.skywalking.apm.plugin.spring.mvc.v3.define.ControllerInstrumentation is not activated. Witness class org.springframework.web.servlet.view.xslt.AbstractXsltView does not exist. 
+WARN 2025-09-26 02:01:01.208 main AbstractClassEnhancePluginDefine : enhance class org.springframework.boot.autoconfigure.web.servlet.error.BasicErrorController by plugin org.apache.skywalking.apm.plugin.spring.mvc.v4.define.ControllerInstrumentation is not activated. Witness class org.springframework.cache.interceptor.DefaultKeyGenerator does not exist. 
+WARN 2025-09-26 02:01:01.208 main AbstractClassEnhancePluginDefine : enhance class org.springframework.boot.autoconfigure.web.servlet.error.BasicErrorController by plugin org.apache.skywalking.apm.plugin.spring.mvc.v4.define.ControllerForLowVersionInstrumentation is not activated. Witness class org.springframework.cache.interceptor.DefaultKeyGenerator does not exist. 
+WARN 2025-09-26 02:01:01.208 main AbstractClassEnhancePluginDefine : enhance class org.springframework.boot.autoconfigure.web.servlet.error.BasicErrorController by plugin org.apache.skywalking.apm.plugin.spring.mvc.v5.define.ControllerInstrumentation is not activated. Witness class org.springframework.beans.annotation.AnnotationBeanUtils does not exist. 
+WARN 2025-09-26 02:01:01.208 main AbstractClassEnhancePluginDefine : enhance class org.springframework.boot.autoconfigure.web.servlet.error.BasicErrorController by plugin org.apache.skywalking.apm.plugin.spring.mvc.v5.define.reactive.ReactiveControllerInstrumentation is not activated. Witness class org.springframework.beans.annotation.AnnotationBeanUtils does not exist. 
+WARN 2025-09-26 02:01:03.764 main AbstractClassEnhancePluginDefine : enhance class org.apache.catalina.core.StandardHostValve by plugin org.apache.skywalking.apm.plugin.tomcat78x.define.TomcatInstrumentation is not activated. Witness class javax.servlet.http.HttpServletResponse does not exist. 
+WARN 2025-09-26 02:01:04.211 main AbstractClassEnhancePluginDefine : enhance class com.mysql.cj.jdbc.NonRegisteringDriver by plugin org.apache.skywalking.apm.plugin.jdbc.mysql.v6.define.CacheIpsDriverInstrumentation is not activated. Witness class com.mysql.cj.api.MysqlConnection does not exist. 
+WARN 2025-09-26 02:01:04.354 main AbstractClassEnhancePluginDefine : enhance class com.mysql.cj.jdbc.ConnectionImpl by plugin org.apache.skywalking.apm.plugin.jdbc.mysql.v6.define.ConnectionInstrumentation is not activated. Witness class com.mysql.cj.api.MysqlConnection does not exist. 
+WARN 2025-09-26 02:01:04.354 main AbstractClassEnhancePluginDefine : enhance class com.mysql.cj.jdbc.ConnectionImpl by plugin org.apache.skywalking.apm.plugin.jdbc.mysql.v6.define.ConnectionImplCreateInstrumentation is not activated. Witness class com.mysql.cj.api.MysqlConnection does not exist. 
+WARN 2025-09-26 02:01:04.512 main AbstractClassEnhancePluginDefine : enhance class com.mysql.cj.jdbc.StatementImpl by plugin org.apache.skywalking.apm.plugin.jdbc.mysql.v6.define.StatementInstrumentation is not activated. Witness class com.mysql.cj.api.MysqlConnection does not exist. 
+WARN 2025-09-26 02:01:04.537 main AbstractClassEnhancePluginDefine : enhance class com.mysql.cj.jdbc.ServerPreparedStatement by plugin org.apache.skywalking.apm.plugin.jdbc.mysql.v6.define.PreparedStatementInstrumentation is not activated. Witness class com.mysql.cj.api.MysqlConnection does not exist. 
+WARN 2025-09-26 02:01:04.537 main AbstractClassEnhancePluginDefine : enhance class com.mysql.cj.jdbc.ServerPreparedStatement by plugin org.apache.skywalking.apm.plugin.jdbc.mysql.v6.define.PreparedStatementSetterInstrumentation is not activated. Witness class com.mysql.cj.api.MysqlConnection does not exist. 
+WARN 2025-09-26 02:01:04.537 main AbstractClassEnhancePluginDefine : enhance class com.mysql.cj.jdbc.ServerPreparedStatement by plugin org.apache.skywalking.apm.plugin.jdbc.mysql.v6.define.PreparedStatementIgnoredSetterInstrumentation is not activated. Witness class com.mysql.cj.api.MysqlConnection does not exist. 
+WARN 2025-09-26 02:01:04.537 main AbstractClassEnhancePluginDefine : enhance class com.mysql.cj.jdbc.ServerPreparedStatement by plugin org.apache.skywalking.apm.plugin.jdbc.mysql.v6.define.PreparedStatementNullSetterInstrumentation is not activated. Witness class com.mysql.cj.api.MysqlConnection does not exist. 
+WARN 2025-09-26 02:01:05.765 main AbstractClassEnhancePluginDefine : enhance class org.springframework.web.method.HandlerMethod by plugin org.apache.skywalking.apm.plugin.spring.mvc.v3.define.HandlerMethodInstrumentation is not activated. Witness class org.springframework.web.servlet.view.xslt.AbstractXsltView does not exist. 
+WARN 2025-09-26 02:01:05.765 main AbstractClassEnhancePluginDefine : enhance class org.springframework.web.method.HandlerMethod by plugin org.apache.skywalking.apm.plugin.spring.mvc.v4.define.HandlerMethodInstrumentation is not activated. Witness class org.springframework.cache.interceptor.DefaultKeyGenerator does not exist. 
+WARN 2025-09-26 02:01:05.765 main AbstractClassEnhancePluginDefine : enhance class org.springframework.web.method.HandlerMethod by plugin org.apache.skywalking.apm.plugin.spring.mvc.v5.define.HandlerMethodInstrumentation is not activated. Witness class org.springframework.beans.annotation.AnnotationBeanUtils does not exist. 
+WARN 2025-09-26 02:01:05.770 main AbstractClassEnhancePluginDefine : enhance class org.springframework.web.method.support.InvocableHandlerMethod by plugin org.apache.skywalking.apm.plugin.spring.mvc.v3.define.InvocableHandlerInstrumentation is not activated. Witness class org.springframework.web.servlet.view.xslt.AbstractXsltView does not exist. 
+WARN 2025-09-26 02:01:05.770 main AbstractClassEnhancePluginDefine : enhance class org.springframework.web.method.support.InvocableHandlerMethod by plugin org.apache.skywalking.apm.plugin.spring.mvc.v4.define.InvocableHandlerInstrumentation is not activated. Witness class org.springframework.cache.interceptor.DefaultKeyGenerator does not exist. 
+INFO 2025-09-26 02:22:40.336 main SkyWalkingAgent : Skywalking agent transformer has installed. 
+INFO 2025-09-26 02:22:40.449 main Version : SkyWalking agent version: 9.1.0-bf18ab1 
+ERROR 2025-09-26 02:22:41.421 grpc-default-executor-1 EventReportServiceClient : Failed to report starting event. 
+org.apache.skywalking.apm.dependencies.io.grpc.StatusRuntimeException: UNAVAILABLE: io exception
+	at org.apache.skywalking.apm.dependencies.io.grpc.Status.asRuntimeException(Status.java:539)
+	at org.apache.skywalking.apm.dependencies.io.grpc.stub.ClientCalls$StreamObserverToCallListenerAdapter.onClose(ClientCalls.java:487)
+	at org.apache.skywalking.apm.dependencies.io.grpc.internal.DelayedClientCall$DelayedListener$3.run(DelayedClientCall.java:489)
+	at org.apache.skywalking.apm.dependencies.io.grpc.internal.DelayedClientCall$DelayedListener.delayOrExecute(DelayedClientCall.java:453)
+	at org.apache.skywalking.apm.dependencies.io.grpc.internal.DelayedClientCall$DelayedListener.onClose(DelayedClientCall.java:486)
+	at org.apache.skywalking.apm.dependencies.io.grpc.internal.ClientCallImpl.closeObserver(ClientCallImpl.java:576)
+	at org.apache.skywalking.apm.dependencies.io.grpc.internal.ClientCallImpl.access$300(ClientCallImpl.java:70)
+	at org.apache.skywalking.apm.dependencies.io.grpc.internal.ClientCallImpl$ClientStreamListenerImpl$1StreamClosed.runInternal(ClientCallImpl.java:757)
+	at org.apache.skywalking.apm.dependencies.io.grpc.internal.ClientCallImpl$ClientStreamListenerImpl$1StreamClosed.runInContext(ClientCallImpl.java:736)
+	at org.apache.skywalking.apm.dependencies.io.grpc.internal.ContextRunnable.run(ContextRunnable.java:37)
+	at org.apache.skywalking.apm.dependencies.io.grpc.internal.SerializingExecutor.run(SerializingExecutor.java:133)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+Caused by: org.apache.skywalking.apm.dependencies.io.netty.channel.AbstractChannel$AnnotatedConnectException: Connection refused: getsockopt: /127.0.0.1:11800
+Caused by: java.net.ConnectException: Connection refused: getsockopt
+	at java.base/sun.nio.ch.Net.pollConnect(Native Method)
+	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:672)
+	at java.base/sun.nio.ch.SocketChannelImpl.finishConnect(SocketChannelImpl.java:946)
+	at org.apache.skywalking.apm.dependencies.io.netty.channel.socket.nio.NioSocketChannel.doFinishConnect(NioSocketChannel.java:337)
+	at org.apache.skywalking.apm.dependencies.io.netty.channel.nio.AbstractNioChannel$AbstractNioUnsafe.finishConnect(AbstractNioChannel.java:334)
+	at org.apache.skywalking.apm.dependencies.io.netty.channel.nio.NioEventLoop.processSelectedKey(NioEventLoop.java:776)
+	at org.apache.skywalking.apm.dependencies.io.netty.channel.nio.NioEventLoop.processSelectedKeysOptimized(NioEventLoop.java:724)
+	at org.apache.skywalking.apm.dependencies.io.netty.channel.nio.NioEventLoop.processSelectedKeys(NioEventLoop.java:650)
+	at org.apache.skywalking.apm.dependencies.io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:562)
+	at org.apache.skywalking.apm.dependencies.io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:997)
+	at org.apache.skywalking.apm.dependencies.io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+	at org.apache.skywalking.apm.dependencies.io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+
+INFO 2025-09-26 02:22:42.613 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-activemq-5.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.613 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-aerospike-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.613 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-armeria-0.84.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.613 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-armeria-0.85.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.613 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-armeria-1.0.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.613 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-asynchttpclient-2.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.613 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-avro-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.613 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-canal-1.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.613 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-cassandra-java-driver-3.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.614 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-clickhouse-0.3.1-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.614 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-clickhouse-0.3.2.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.614 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-cxf-3.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.614 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-dubbo-2.7.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.614 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-dubbo-3.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.614 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-dubbo-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.614 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-elastic-job-2.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.614 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-elasticjob-3.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.614 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-elasticsearch-5.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.614 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-elasticsearch-6.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.615 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-elasticsearch-7.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.615 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-feign-default-http-9.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.615 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-finagle-6.25.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.615 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-grizzly-2.x-4.x-work-threadpool-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.615 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-grizzly-2.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.615 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-grpc-1.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.615 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-guava-eventbus-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.615 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-h2-1.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.615 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-hbase-1.x-2.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.615 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-hikaricp-3.x-4.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.615 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-httpasyncclient-4.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.615 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-httpclient-3.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.615 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-httpClient-4.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.615 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-httpclient-5.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.616 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-httpclient-commons-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.616 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-hutool-http-5.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.616 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-hystrix-1.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.616 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-impala-jdbc-2.6.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.616 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-influxdb-2.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.616 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-jdbc-commons-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.617 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-jersey-2.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.617 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-jersey-3.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.617 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-jetty-client-11.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.617 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-jetty-client-9.0-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.617 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-jetty-client-9.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.617 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-jetty-server-11.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.617 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-jetty-server-9.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.617 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-jetty-thread-pool-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.617 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-kafka-commons-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.617 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-kafka-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.618 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-kylin-jdbc-2.6.x-3.x-4.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.618 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-lettuce-5.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.618 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-light4j-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.618 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-mariadb-2.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.618 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-mongodb-2.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.618 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-mongodb-3.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.618 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-mongodb-4.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.618 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-mssql-commons-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.618 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-mssql-jdbc-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.618 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-mssql-jtds-1.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.619 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-mysql-5.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.619 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-mysql-6.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.619 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-mysql-8.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.619 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-mysql-commons-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.619 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-neo4j-4.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.620 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-netty-socketio-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.620 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-nutz-http-1.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.620 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-nutz-mvc-annotation-1.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.620 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-okhttp-3.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.620 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-okhttp-4.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.620 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-okhttp-common-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.620 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-play-2.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.620 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-postgresql-8.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.620 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-pulsar-2.2-2.7-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.620 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-pulsar-2.8.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.620 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-pulsar-common-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.620 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-quasar-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.621 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-rabbitmq-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.621 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-redisson-3.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.621 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-resttemplate-3.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.621 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-resttemplate-4.3.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.621 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-rocketmq-3.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.621 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-rocketmq-4.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.621 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-rocketMQ-5.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.621 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-rocketmq-client-java-5.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.621 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-servicecomb-java-chassis-2.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.621 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-sharding-sphere-3.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.621 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-sharding-sphere-4.1.0-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.622 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-shardingsphere-4.0.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.622 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-shardingsphere-5.0.0-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.622 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-solrj-7.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.622 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-spring-async-annotation-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.622 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-spring-cloud-feign-1.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.622 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-spring-cloud-feign-2.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.622 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-spring-concurrent-util-4.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.622 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-spring-core-patch-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.622 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-spring-kafka-1.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.622 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-spring-kafka-2.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.623 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-spring-scheduled-annotation-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.623 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-springmvc-annotation-3.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.623 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-springmvc-annotation-4.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.623 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-springmvc-annotation-5.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.623 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-springmvc-annotation-commons-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.623 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-spymemcached-2.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.624 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-struts2-2.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.624 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-tomcat-thread-pool-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.624 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-undertow-2.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.624 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-undertow-worker-thread-pool-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.624 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-vertx-core-3.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.624 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-vertx-core-4.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.625 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-xmemcached-2.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.625 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-xxl-job-2.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.625 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\baidu-brpc-3.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.625 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\baidu-brpc-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.625 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\dbcp-2.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.625 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\druid-1.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.625 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\dubbo-2.7.x-conflict-patch-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.625 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\dubbo-3.x-conflict-patch-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.625 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\dubbo-conflict-patch-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.625 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\elasticsearch-common-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.625 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\graphql-12.x-15.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.625 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\graphql-16plus-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.625 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\graphql-8.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.625 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\graphql-9.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.626 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\jedis-2.x-3.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.626 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\jedis-4.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.626 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\jsonrpc4j-1.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.626 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\micronaut-http-client-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.626 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\micronaut-http-server-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.626 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\motan-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.626 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\nats-2.14.x-2.15.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.626 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\okhttp-2.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.626 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\resteasy-server-3.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.626 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\resteasy-server-4.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.626 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\resteasy-server-6.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.626 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\resttemplate-commons-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.626 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\sofa-rpc-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.626 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\spring-commons-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.626 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\spring-webflux-5.x-webclient-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.627 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\thrift-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.627 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\tomcat-10x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.627 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\tomcat-7.x-8.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.627 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\websphere-liberty-23.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.628 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\activations\apm-toolkit-kafka-activation-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.628 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\activations\apm-toolkit-log4j-1.x-activation-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.628 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\activations\apm-toolkit-log4j-2.x-activation-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.628 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\activations\apm-toolkit-logback-1.x-activation-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.628 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\activations\apm-toolkit-logging-common-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.628 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\activations\apm-toolkit-meter-activation-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.628 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\activations\apm-toolkit-micrometer-activation-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.628 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\activations\apm-toolkit-opentracing-activation-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.628 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\activations\apm-toolkit-trace-activation-9.1.0.jar loaded. 
+INFO 2025-09-26 02:22:42.628 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\activations\apm-toolkit-webflux-activation-9.1.0.jar loaded. 
+WARN 2025-09-26 02:22:43.252 Thread-1 AbstractClassEnhancePluginDefine : enhance class org.springframework.web.client.RestTemplate by plugin org.apache.skywalking.apm.plugin.spring.resttemplate.sync.define.RestTemplateInstrumentation3x is not activated. Witness class org.springframework.web.context.support.ServletContextPropertyPlaceholderConfigurer does not exist. 
+WARN 2025-09-26 02:22:43.253 Thread-1 AbstractClassEnhancePluginDefine : enhance class org.springframework.web.client.RestTemplate by plugin org.apache.skywalking.apm.plugin.spring.resttemplate.sync.define.RestTemplateInstrumentation4x is not activated. Witness class org.springframework.remoting.httpinvoker.AbstractHttpInvokerRequestExecutor does not exist. 
+WARN 2025-09-26 02:22:43.427 main AbstractClassEnhancePluginDefine : enhance class com.coder.controller.OrderController by plugin org.apache.skywalking.apm.plugin.spring.mvc.v4.define.RestControllerInstrumentation is not activated. Witness class org.springframework.cache.interceptor.DefaultKeyGenerator does not exist. 
+WARN 2025-09-26 02:22:43.427 main AbstractClassEnhancePluginDefine : enhance class com.coder.controller.OrderController by plugin org.apache.skywalking.apm.plugin.spring.mvc.v4.define.RestControllerForLowVersionInstrumentation is not activated. Witness class org.springframework.cache.interceptor.DefaultKeyGenerator does not exist. 
+WARN 2025-09-26 02:22:43.427 main AbstractClassEnhancePluginDefine : enhance class com.coder.controller.OrderController by plugin org.apache.skywalking.apm.plugin.spring.mvc.v5.define.RestControllerInstrumentation is not activated. Witness class org.springframework.beans.annotation.AnnotationBeanUtils does not exist. 
+WARN 2025-09-26 02:22:43.427 main AbstractClassEnhancePluginDefine : enhance class com.coder.controller.OrderController by plugin org.apache.skywalking.apm.plugin.spring.mvc.v5.define.reactive.ReactiveRestControllerInstrumentation is not activated. Witness class org.springframework.beans.annotation.AnnotationBeanUtils does not exist. 
+WARN 2025-09-26 02:22:43.878 main AbstractClassEnhancePluginDefine : enhance class org.springframework.boot.autoconfigure.web.servlet.error.BasicErrorController by plugin org.apache.skywalking.apm.plugin.spring.mvc.v3.define.ControllerInstrumentation is not activated. Witness class org.springframework.web.servlet.view.xslt.AbstractXsltView does not exist. 
+WARN 2025-09-26 02:22:43.878 main AbstractClassEnhancePluginDefine : enhance class org.springframework.boot.autoconfigure.web.servlet.error.BasicErrorController by plugin org.apache.skywalking.apm.plugin.spring.mvc.v4.define.ControllerInstrumentation is not activated. Witness class org.springframework.cache.interceptor.DefaultKeyGenerator does not exist. 
+WARN 2025-09-26 02:22:43.878 main AbstractClassEnhancePluginDefine : enhance class org.springframework.boot.autoconfigure.web.servlet.error.BasicErrorController by plugin org.apache.skywalking.apm.plugin.spring.mvc.v4.define.ControllerForLowVersionInstrumentation is not activated. Witness class org.springframework.cache.interceptor.DefaultKeyGenerator does not exist. 
+WARN 2025-09-26 02:22:43.878 main AbstractClassEnhancePluginDefine : enhance class org.springframework.boot.autoconfigure.web.servlet.error.BasicErrorController by plugin org.apache.skywalking.apm.plugin.spring.mvc.v5.define.ControllerInstrumentation is not activated. Witness class org.springframework.beans.annotation.AnnotationBeanUtils does not exist. 
+WARN 2025-09-26 02:22:43.878 main AbstractClassEnhancePluginDefine : enhance class org.springframework.boot.autoconfigure.web.servlet.error.BasicErrorController by plugin org.apache.skywalking.apm.plugin.spring.mvc.v5.define.reactive.ReactiveControllerInstrumentation is not activated. Witness class org.springframework.beans.annotation.AnnotationBeanUtils does not exist. 
+WARN 2025-09-26 02:22:46.542 main AbstractClassEnhancePluginDefine : enhance class org.apache.catalina.core.StandardHostValve by plugin org.apache.skywalking.apm.plugin.tomcat78x.define.TomcatInstrumentation is not activated. Witness class javax.servlet.http.HttpServletResponse does not exist. 
+WARN 2025-09-26 02:22:46.959 main AbstractClassEnhancePluginDefine : enhance class com.mysql.cj.jdbc.NonRegisteringDriver by plugin org.apache.skywalking.apm.plugin.jdbc.mysql.v6.define.CacheIpsDriverInstrumentation is not activated. Witness class com.mysql.cj.api.MysqlConnection does not exist. 
+WARN 2025-09-26 02:22:47.109 main AbstractClassEnhancePluginDefine : enhance class com.mysql.cj.jdbc.ConnectionImpl by plugin org.apache.skywalking.apm.plugin.jdbc.mysql.v6.define.ConnectionInstrumentation is not activated. Witness class com.mysql.cj.api.MysqlConnection does not exist. 
+WARN 2025-09-26 02:22:47.109 main AbstractClassEnhancePluginDefine : enhance class com.mysql.cj.jdbc.ConnectionImpl by plugin org.apache.skywalking.apm.plugin.jdbc.mysql.v6.define.ConnectionImplCreateInstrumentation is not activated. Witness class com.mysql.cj.api.MysqlConnection does not exist. 
+WARN 2025-09-26 02:22:47.276 main AbstractClassEnhancePluginDefine : enhance class com.mysql.cj.jdbc.StatementImpl by plugin org.apache.skywalking.apm.plugin.jdbc.mysql.v6.define.StatementInstrumentation is not activated. Witness class com.mysql.cj.api.MysqlConnection does not exist. 
+WARN 2025-09-26 02:22:47.305 main AbstractClassEnhancePluginDefine : enhance class com.mysql.cj.jdbc.ServerPreparedStatement by plugin org.apache.skywalking.apm.plugin.jdbc.mysql.v6.define.PreparedStatementInstrumentation is not activated. Witness class com.mysql.cj.api.MysqlConnection does not exist. 
+WARN 2025-09-26 02:22:47.305 main AbstractClassEnhancePluginDefine : enhance class com.mysql.cj.jdbc.ServerPreparedStatement by plugin org.apache.skywalking.apm.plugin.jdbc.mysql.v6.define.PreparedStatementSetterInstrumentation is not activated. Witness class com.mysql.cj.api.MysqlConnection does not exist. 
+WARN 2025-09-26 02:22:47.305 main AbstractClassEnhancePluginDefine : enhance class com.mysql.cj.jdbc.ServerPreparedStatement by plugin org.apache.skywalking.apm.plugin.jdbc.mysql.v6.define.PreparedStatementIgnoredSetterInstrumentation is not activated. Witness class com.mysql.cj.api.MysqlConnection does not exist. 
+WARN 2025-09-26 02:22:47.305 main AbstractClassEnhancePluginDefine : enhance class com.mysql.cj.jdbc.ServerPreparedStatement by plugin org.apache.skywalking.apm.plugin.jdbc.mysql.v6.define.PreparedStatementNullSetterInstrumentation is not activated. Witness class com.mysql.cj.api.MysqlConnection does not exist. 
+WARN 2025-09-26 02:22:48.560 main AbstractClassEnhancePluginDefine : enhance class org.springframework.web.method.HandlerMethod by plugin org.apache.skywalking.apm.plugin.spring.mvc.v3.define.HandlerMethodInstrumentation is not activated. Witness class org.springframework.web.servlet.view.xslt.AbstractXsltView does not exist. 
+WARN 2025-09-26 02:22:48.560 main AbstractClassEnhancePluginDefine : enhance class org.springframework.web.method.HandlerMethod by plugin org.apache.skywalking.apm.plugin.spring.mvc.v4.define.HandlerMethodInstrumentation is not activated. Witness class org.springframework.cache.interceptor.DefaultKeyGenerator does not exist. 
+WARN 2025-09-26 02:22:48.560 main AbstractClassEnhancePluginDefine : enhance class org.springframework.web.method.HandlerMethod by plugin org.apache.skywalking.apm.plugin.spring.mvc.v5.define.HandlerMethodInstrumentation is not activated. Witness class org.springframework.beans.annotation.AnnotationBeanUtils does not exist. 
+WARN 2025-09-26 02:22:48.565 main AbstractClassEnhancePluginDefine : enhance class org.springframework.web.method.support.InvocableHandlerMethod by plugin org.apache.skywalking.apm.plugin.spring.mvc.v3.define.InvocableHandlerInstrumentation is not activated. Witness class org.springframework.web.servlet.view.xslt.AbstractXsltView does not exist. 
+WARN 2025-09-26 02:22:48.565 main AbstractClassEnhancePluginDefine : enhance class org.springframework.web.method.support.InvocableHandlerMethod by plugin org.apache.skywalking.apm.plugin.spring.mvc.v4.define.InvocableHandlerInstrumentation is not activated. Witness class org.springframework.cache.interceptor.DefaultKeyGenerator does not exist. 
+INFO 2025-09-26 03:24:51.351 main SkyWalkingAgent : Skywalking agent transformer has installed. 
+INFO 2025-09-26 03:24:51.517 main Version : SkyWalking agent version: 9.1.0-bf18ab1 
+INFO 2025-09-26 03:24:53.819 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-activemq-5.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.819 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-aerospike-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.819 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-armeria-0.84.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.820 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-armeria-0.85.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.820 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-armeria-1.0.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.820 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-asynchttpclient-2.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.820 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-avro-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.820 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-canal-1.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.820 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-cassandra-java-driver-3.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.820 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-clickhouse-0.3.1-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.820 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-clickhouse-0.3.2.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.820 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-cxf-3.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.820 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-dubbo-2.7.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.820 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-dubbo-3.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.820 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-dubbo-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.820 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-elastic-job-2.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.821 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-elasticjob-3.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.821 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-elasticsearch-5.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.821 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-elasticsearch-6.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.821 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-elasticsearch-7.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.821 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-feign-default-http-9.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.821 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-finagle-6.25.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.821 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-grizzly-2.x-4.x-work-threadpool-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.821 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-grizzly-2.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.821 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-grpc-1.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.821 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-guava-eventbus-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.821 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-h2-1.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.821 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-hbase-1.x-2.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.822 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-hikaricp-3.x-4.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.822 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-httpasyncclient-4.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.822 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-httpclient-3.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.822 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-httpClient-4.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.822 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-httpclient-5.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.822 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-httpclient-commons-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.823 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-hutool-http-5.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.823 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-hystrix-1.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.823 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-impala-jdbc-2.6.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.823 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-influxdb-2.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.823 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-jdbc-commons-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.823 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-jersey-2.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.823 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-jersey-3.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.823 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-jetty-client-11.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.823 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-jetty-client-9.0-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.823 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-jetty-client-9.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.823 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-jetty-server-11.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.823 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-jetty-server-9.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.824 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-jetty-thread-pool-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.824 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-kafka-commons-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.824 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-kafka-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.824 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-kylin-jdbc-2.6.x-3.x-4.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.824 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-lettuce-5.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.825 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-light4j-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.825 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-mariadb-2.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.825 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-mongodb-2.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.825 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-mongodb-3.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.825 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-mongodb-4.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.825 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-mssql-commons-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.825 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-mssql-jdbc-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.825 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-mssql-jtds-1.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.825 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-mysql-5.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.825 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-mysql-6.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.825 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-mysql-8.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.825 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-mysql-commons-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.825 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-neo4j-4.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.825 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-netty-socketio-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.826 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-nutz-http-1.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.826 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-nutz-mvc-annotation-1.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.826 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-okhttp-3.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.826 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-okhttp-4.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.826 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-okhttp-common-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.826 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-play-2.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.826 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-postgresql-8.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.826 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-pulsar-2.2-2.7-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.826 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-pulsar-2.8.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.826 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-pulsar-common-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.826 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-quasar-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.826 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-rabbitmq-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.827 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-redisson-3.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.827 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-resttemplate-3.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.827 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-resttemplate-4.3.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.827 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-rocketmq-3.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.827 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-rocketmq-4.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.827 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-rocketMQ-5.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.827 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-rocketmq-client-java-5.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.827 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-servicecomb-java-chassis-2.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.827 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-sharding-sphere-3.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.827 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-sharding-sphere-4.1.0-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.827 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-shardingsphere-4.0.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.827 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-shardingsphere-5.0.0-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.827 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-solrj-7.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.827 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-spring-async-annotation-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.827 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-spring-cloud-feign-1.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.828 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-spring-cloud-feign-2.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.828 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-spring-concurrent-util-4.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.828 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-spring-core-patch-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.828 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-spring-kafka-1.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.828 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-spring-kafka-2.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.828 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-spring-scheduled-annotation-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.828 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-springmvc-annotation-3.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.828 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-springmvc-annotation-4.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.828 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-springmvc-annotation-5.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.828 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-springmvc-annotation-commons-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.828 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-spymemcached-2.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.828 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-struts2-2.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.829 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-tomcat-thread-pool-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.829 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-undertow-2.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.829 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-undertow-worker-thread-pool-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.830 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-vertx-core-3.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.830 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-vertx-core-4.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.830 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-xmemcached-2.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.830 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-xxl-job-2.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.830 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\baidu-brpc-3.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.830 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\baidu-brpc-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.830 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\dbcp-2.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.830 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\druid-1.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.830 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\dubbo-2.7.x-conflict-patch-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.830 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\dubbo-3.x-conflict-patch-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.830 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\dubbo-conflict-patch-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.831 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\elasticsearch-common-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.831 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\graphql-12.x-15.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.831 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\graphql-16plus-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.831 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\graphql-8.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.831 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\graphql-9.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.831 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\jedis-2.x-3.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.831 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\jedis-4.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.831 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\jsonrpc4j-1.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.831 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\micronaut-http-client-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.831 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\micronaut-http-server-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.831 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\motan-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.831 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\nats-2.14.x-2.15.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.831 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\okhttp-2.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.832 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\resteasy-server-3.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.832 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\resteasy-server-4.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.832 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\resteasy-server-6.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.832 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\resttemplate-commons-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.832 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\sofa-rpc-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.832 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\spring-commons-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.832 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\spring-webflux-5.x-webclient-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.832 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\thrift-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.832 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\tomcat-10x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.832 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\tomcat-7.x-8.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.832 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\websphere-liberty-23.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.832 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\activations\apm-toolkit-kafka-activation-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.833 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\activations\apm-toolkit-log4j-1.x-activation-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.833 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\activations\apm-toolkit-log4j-2.x-activation-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.833 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\activations\apm-toolkit-logback-1.x-activation-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.833 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\activations\apm-toolkit-logging-common-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.833 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\activations\apm-toolkit-meter-activation-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.833 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\activations\apm-toolkit-micrometer-activation-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.833 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\activations\apm-toolkit-opentracing-activation-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.833 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\activations\apm-toolkit-trace-activation-9.1.0.jar loaded. 
+INFO 2025-09-26 03:24:53.834 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\activations\apm-toolkit-webflux-activation-9.1.0.jar loaded. 
+WARN 2025-09-26 03:24:54.460 Thread-1 AbstractClassEnhancePluginDefine : enhance class org.springframework.web.client.RestTemplate by plugin org.apache.skywalking.apm.plugin.spring.resttemplate.sync.define.RestTemplateInstrumentation3x is not activated. Witness class org.springframework.web.context.support.ServletContextPropertyPlaceholderConfigurer does not exist. 
+WARN 2025-09-26 03:24:54.460 Thread-1 AbstractClassEnhancePluginDefine : enhance class org.springframework.web.client.RestTemplate by plugin org.apache.skywalking.apm.plugin.spring.resttemplate.sync.define.RestTemplateInstrumentation4x is not activated. Witness class org.springframework.remoting.httpinvoker.AbstractHttpInvokerRequestExecutor does not exist. 
+WARN 2025-09-26 03:24:54.624 main AbstractClassEnhancePluginDefine : enhance class com.coder.controller.ItemorderController by plugin org.apache.skywalking.apm.plugin.spring.mvc.v4.define.RestControllerInstrumentation is not activated. Witness class org.springframework.cache.interceptor.DefaultKeyGenerator does not exist. 
+WARN 2025-09-26 03:24:54.624 main AbstractClassEnhancePluginDefine : enhance class com.coder.controller.ItemorderController by plugin org.apache.skywalking.apm.plugin.spring.mvc.v4.define.RestControllerForLowVersionInstrumentation is not activated. Witness class org.springframework.cache.interceptor.DefaultKeyGenerator does not exist. 
+WARN 2025-09-26 03:24:54.624 main AbstractClassEnhancePluginDefine : enhance class com.coder.controller.ItemorderController by plugin org.apache.skywalking.apm.plugin.spring.mvc.v5.define.RestControllerInstrumentation is not activated. Witness class org.springframework.beans.annotation.AnnotationBeanUtils does not exist. 
+WARN 2025-09-26 03:24:54.624 main AbstractClassEnhancePluginDefine : enhance class com.coder.controller.ItemorderController by plugin org.apache.skywalking.apm.plugin.spring.mvc.v5.define.reactive.ReactiveRestControllerInstrumentation is not activated. Witness class org.springframework.beans.annotation.AnnotationBeanUtils does not exist. 
+WARN 2025-09-26 03:24:55.082 main AbstractClassEnhancePluginDefine : enhance class org.springframework.boot.autoconfigure.web.servlet.error.BasicErrorController by plugin org.apache.skywalking.apm.plugin.spring.mvc.v3.define.ControllerInstrumentation is not activated. Witness class org.springframework.web.servlet.view.xslt.AbstractXsltView does not exist. 
+WARN 2025-09-26 03:24:55.082 main AbstractClassEnhancePluginDefine : enhance class org.springframework.boot.autoconfigure.web.servlet.error.BasicErrorController by plugin org.apache.skywalking.apm.plugin.spring.mvc.v4.define.ControllerInstrumentation is not activated. Witness class org.springframework.cache.interceptor.DefaultKeyGenerator does not exist. 
+WARN 2025-09-26 03:24:55.083 main AbstractClassEnhancePluginDefine : enhance class org.springframework.boot.autoconfigure.web.servlet.error.BasicErrorController by plugin org.apache.skywalking.apm.plugin.spring.mvc.v4.define.ControllerForLowVersionInstrumentation is not activated. Witness class org.springframework.cache.interceptor.DefaultKeyGenerator does not exist. 
+WARN 2025-09-26 03:24:55.083 main AbstractClassEnhancePluginDefine : enhance class org.springframework.boot.autoconfigure.web.servlet.error.BasicErrorController by plugin org.apache.skywalking.apm.plugin.spring.mvc.v5.define.ControllerInstrumentation is not activated. Witness class org.springframework.beans.annotation.AnnotationBeanUtils does not exist. 
+WARN 2025-09-26 03:24:55.083 main AbstractClassEnhancePluginDefine : enhance class org.springframework.boot.autoconfigure.web.servlet.error.BasicErrorController by plugin org.apache.skywalking.apm.plugin.spring.mvc.v5.define.reactive.ReactiveControllerInstrumentation is not activated. Witness class org.springframework.beans.annotation.AnnotationBeanUtils does not exist. 
+WARN 2025-09-26 03:25:27.873 main AbstractClassEnhancePluginDefine : enhance class org.apache.catalina.core.StandardHostValve by plugin org.apache.skywalking.apm.plugin.tomcat78x.define.TomcatInstrumentation is not activated. Witness class javax.servlet.http.HttpServletResponse does not exist. 
+WARN 2025-09-26 03:25:28.328 main AbstractClassEnhancePluginDefine : enhance class com.mysql.cj.jdbc.NonRegisteringDriver by plugin org.apache.skywalking.apm.plugin.jdbc.mysql.v6.define.CacheIpsDriverInstrumentation is not activated. Witness class com.mysql.cj.api.MysqlConnection does not exist. 
+WARN 2025-09-26 03:25:28.477 main AbstractClassEnhancePluginDefine : enhance class com.mysql.cj.jdbc.ConnectionImpl by plugin org.apache.skywalking.apm.plugin.jdbc.mysql.v6.define.ConnectionInstrumentation is not activated. Witness class com.mysql.cj.api.MysqlConnection does not exist. 
+WARN 2025-09-26 03:25:28.477 main AbstractClassEnhancePluginDefine : enhance class com.mysql.cj.jdbc.ConnectionImpl by plugin org.apache.skywalking.apm.plugin.jdbc.mysql.v6.define.ConnectionImplCreateInstrumentation is not activated. Witness class com.mysql.cj.api.MysqlConnection does not exist. 
+WARN 2025-09-26 03:25:28.629 main AbstractClassEnhancePluginDefine : enhance class com.mysql.cj.jdbc.StatementImpl by plugin org.apache.skywalking.apm.plugin.jdbc.mysql.v6.define.StatementInstrumentation is not activated. Witness class com.mysql.cj.api.MysqlConnection does not exist. 
+WARN 2025-09-26 03:25:28.657 main AbstractClassEnhancePluginDefine : enhance class com.mysql.cj.jdbc.ServerPreparedStatement by plugin org.apache.skywalking.apm.plugin.jdbc.mysql.v6.define.PreparedStatementInstrumentation is not activated. Witness class com.mysql.cj.api.MysqlConnection does not exist. 
+WARN 2025-09-26 03:25:28.657 main AbstractClassEnhancePluginDefine : enhance class com.mysql.cj.jdbc.ServerPreparedStatement by plugin org.apache.skywalking.apm.plugin.jdbc.mysql.v6.define.PreparedStatementSetterInstrumentation is not activated. Witness class com.mysql.cj.api.MysqlConnection does not exist. 
+WARN 2025-09-26 03:25:28.657 main AbstractClassEnhancePluginDefine : enhance class com.mysql.cj.jdbc.ServerPreparedStatement by plugin org.apache.skywalking.apm.plugin.jdbc.mysql.v6.define.PreparedStatementIgnoredSetterInstrumentation is not activated. Witness class com.mysql.cj.api.MysqlConnection does not exist. 
+WARN 2025-09-26 03:25:28.657 main AbstractClassEnhancePluginDefine : enhance class com.mysql.cj.jdbc.ServerPreparedStatement by plugin org.apache.skywalking.apm.plugin.jdbc.mysql.v6.define.PreparedStatementNullSetterInstrumentation is not activated. Witness class com.mysql.cj.api.MysqlConnection does not exist. 
+WARN 2025-09-26 03:25:44.945 main AbstractClassEnhancePluginDefine : enhance class org.springframework.web.method.HandlerMethod by plugin org.apache.skywalking.apm.plugin.spring.mvc.v3.define.HandlerMethodInstrumentation is not activated. Witness class org.springframework.web.servlet.view.xslt.AbstractXsltView does not exist. 
+WARN 2025-09-26 03:25:44.945 main AbstractClassEnhancePluginDefine : enhance class org.springframework.web.method.HandlerMethod by plugin org.apache.skywalking.apm.plugin.spring.mvc.v4.define.HandlerMethodInstrumentation is not activated. Witness class org.springframework.cache.interceptor.DefaultKeyGenerator does not exist. 
+WARN 2025-09-26 03:25:44.945 main AbstractClassEnhancePluginDefine : enhance class org.springframework.web.method.HandlerMethod by plugin org.apache.skywalking.apm.plugin.spring.mvc.v5.define.HandlerMethodInstrumentation is not activated. Witness class org.springframework.beans.annotation.AnnotationBeanUtils does not exist. 
+WARN 2025-09-26 03:25:44.950 main AbstractClassEnhancePluginDefine : enhance class org.springframework.web.method.support.InvocableHandlerMethod by plugin org.apache.skywalking.apm.plugin.spring.mvc.v3.define.InvocableHandlerInstrumentation is not activated. Witness class org.springframework.web.servlet.view.xslt.AbstractXsltView does not exist. 
+WARN 2025-09-26 03:25:44.950 main AbstractClassEnhancePluginDefine : enhance class org.springframework.web.method.support.InvocableHandlerMethod by plugin org.apache.skywalking.apm.plugin.spring.mvc.v4.define.InvocableHandlerInstrumentation is not activated. Witness class org.springframework.cache.interceptor.DefaultKeyGenerator does not exist. 
+INFO 2025-09-26 03:46:31.558 main SkyWalkingAgent : Skywalking agent transformer has installed. 
+INFO 2025-09-26 03:46:31.673 main Version : SkyWalking agent version: 9.1.0-bf18ab1 
+INFO 2025-09-26 03:46:33.612 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-activemq-5.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.612 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-aerospike-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.612 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-armeria-0.84.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.612 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-armeria-0.85.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.613 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-armeria-1.0.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.613 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-asynchttpclient-2.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.613 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-avro-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.613 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-canal-1.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.613 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-cassandra-java-driver-3.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.613 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-clickhouse-0.3.1-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.613 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-clickhouse-0.3.2.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.613 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-cxf-3.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.613 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-dubbo-2.7.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.613 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-dubbo-3.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.613 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-dubbo-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.613 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-elastic-job-2.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.613 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-elasticjob-3.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.614 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-elasticsearch-5.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.614 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-elasticsearch-6.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.614 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-elasticsearch-7.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.614 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-feign-default-http-9.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.614 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-finagle-6.25.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.614 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-grizzly-2.x-4.x-work-threadpool-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.614 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-grizzly-2.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.614 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-grpc-1.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.614 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-guava-eventbus-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.614 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-h2-1.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.614 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-hbase-1.x-2.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.614 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-hikaricp-3.x-4.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.614 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-httpasyncclient-4.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.614 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-httpclient-3.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.614 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-httpClient-4.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.615 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-httpclient-5.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.615 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-httpclient-commons-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.615 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-hutool-http-5.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.615 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-hystrix-1.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.615 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-impala-jdbc-2.6.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.615 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-influxdb-2.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.615 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-jdbc-commons-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.615 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-jersey-2.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.615 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-jersey-3.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.615 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-jetty-client-11.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.615 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-jetty-client-9.0-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.615 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-jetty-client-9.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.615 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-jetty-server-11.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.616 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-jetty-server-9.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.616 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-jetty-thread-pool-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.616 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-kafka-commons-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.616 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-kafka-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.616 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-kylin-jdbc-2.6.x-3.x-4.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.616 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-lettuce-5.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.616 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-light4j-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.616 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-mariadb-2.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.616 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-mongodb-2.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.616 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-mongodb-3.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.616 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-mongodb-4.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.616 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-mssql-commons-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.616 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-mssql-jdbc-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.617 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-mssql-jtds-1.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.617 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-mysql-5.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.617 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-mysql-6.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.617 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-mysql-8.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.617 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-mysql-commons-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.617 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-neo4j-4.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.617 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-netty-socketio-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.617 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-nutz-http-1.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.617 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-nutz-mvc-annotation-1.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.617 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-okhttp-3.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.617 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-okhttp-4.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.617 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-okhttp-common-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.617 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-play-2.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.617 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-postgresql-8.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.617 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-pulsar-2.2-2.7-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.618 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-pulsar-2.8.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.618 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-pulsar-common-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.618 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-quasar-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.618 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-rabbitmq-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.618 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-redisson-3.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.618 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-resttemplate-3.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.618 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-resttemplate-4.3.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.618 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-rocketmq-3.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.618 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-rocketmq-4.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.618 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-rocketMQ-5.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.618 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-rocketmq-client-java-5.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.619 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-servicecomb-java-chassis-2.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.619 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-sharding-sphere-3.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.619 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-sharding-sphere-4.1.0-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.619 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-shardingsphere-4.0.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.619 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-shardingsphere-5.0.0-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.619 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-solrj-7.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.619 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-spring-async-annotation-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.619 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-spring-cloud-feign-1.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.619 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-spring-cloud-feign-2.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.619 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-spring-concurrent-util-4.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.619 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-spring-core-patch-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.619 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-spring-kafka-1.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.619 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-spring-kafka-2.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.619 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-spring-scheduled-annotation-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.620 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-springmvc-annotation-3.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.620 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-springmvc-annotation-4.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.620 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-springmvc-annotation-5.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.620 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-springmvc-annotation-commons-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.620 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-spymemcached-2.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.620 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-struts2-2.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.620 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-tomcat-thread-pool-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.620 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-undertow-2.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.620 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-undertow-worker-thread-pool-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.620 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-vertx-core-3.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.620 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-vertx-core-4.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.620 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-xmemcached-2.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.621 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\apm-xxl-job-2.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.621 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\baidu-brpc-3.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.621 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\baidu-brpc-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.621 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\dbcp-2.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.621 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\druid-1.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.621 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\dubbo-2.7.x-conflict-patch-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.621 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\dubbo-3.x-conflict-patch-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.621 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\dubbo-conflict-patch-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.621 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\elasticsearch-common-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.621 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\graphql-12.x-15.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.621 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\graphql-16plus-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.621 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\graphql-8.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.621 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\graphql-9.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.622 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\jedis-2.x-3.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.622 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\jedis-4.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.622 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\jsonrpc4j-1.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.622 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\micronaut-http-client-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.622 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\micronaut-http-server-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.622 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\motan-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.622 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\nats-2.14.x-2.15.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.622 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\okhttp-2.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.622 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\resteasy-server-3.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.622 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\resteasy-server-4.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.623 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\resteasy-server-6.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.623 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\resttemplate-commons-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.623 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\sofa-rpc-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.623 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\spring-commons-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.623 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\spring-webflux-5.x-webclient-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.623 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\thrift-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.623 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\tomcat-10x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.623 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\tomcat-7.x-8.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.623 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\plugins\websphere-liberty-23.x-plugin-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.623 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\activations\apm-toolkit-kafka-activation-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.623 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\activations\apm-toolkit-log4j-1.x-activation-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.623 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\activations\apm-toolkit-log4j-2.x-activation-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.624 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\activations\apm-toolkit-logback-1.x-activation-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.624 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\activations\apm-toolkit-logging-common-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.624 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\activations\apm-toolkit-meter-activation-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.624 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\activations\apm-toolkit-micrometer-activation-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.624 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\activations\apm-toolkit-opentracing-activation-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.624 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\activations\apm-toolkit-trace-activation-9.1.0.jar loaded. 
+INFO 2025-09-26 03:46:33.624 main AgentClassLoader : C:\Java\WorkSpace\SpringCloudAlibaba\seata\order\skywalking-agent\activations\apm-toolkit-webflux-activation-9.1.0.jar loaded. 
+WARN 2025-09-26 03:46:34.218 Thread-1 AbstractClassEnhancePluginDefine : enhance class org.springframework.web.client.RestTemplate by plugin org.apache.skywalking.apm.plugin.spring.resttemplate.sync.define.RestTemplateInstrumentation3x is not activated. Witness class org.springframework.web.context.support.ServletContextPropertyPlaceholderConfigurer does not exist. 
+WARN 2025-09-26 03:46:34.219 Thread-1 AbstractClassEnhancePluginDefine : enhance class org.springframework.web.client.RestTemplate by plugin org.apache.skywalking.apm.plugin.spring.resttemplate.sync.define.RestTemplateInstrumentation4x is not activated. Witness class org.springframework.remoting.httpinvoker.AbstractHttpInvokerRequestExecutor does not exist. 
+WARN 2025-09-26 03:46:34.380 main AbstractClassEnhancePluginDefine : enhance class com.coder.controller.OrderController by plugin org.apache.skywalking.apm.plugin.spring.mvc.v4.define.RestControllerInstrumentation is not activated. Witness class org.springframework.cache.interceptor.DefaultKeyGenerator does not exist. 
+WARN 2025-09-26 03:46:34.380 main AbstractClassEnhancePluginDefine : enhance class com.coder.controller.OrderController by plugin org.apache.skywalking.apm.plugin.spring.mvc.v4.define.RestControllerForLowVersionInstrumentation is not activated. Witness class org.springframework.cache.interceptor.DefaultKeyGenerator does not exist. 
+WARN 2025-09-26 03:46:34.380 main AbstractClassEnhancePluginDefine : enhance class com.coder.controller.OrderController by plugin org.apache.skywalking.apm.plugin.spring.mvc.v5.define.RestControllerInstrumentation is not activated. Witness class org.springframework.beans.annotation.AnnotationBeanUtils does not exist. 
+WARN 2025-09-26 03:46:34.380 main AbstractClassEnhancePluginDefine : enhance class com.coder.controller.OrderController by plugin org.apache.skywalking.apm.plugin.spring.mvc.v5.define.reactive.ReactiveRestControllerInstrumentation is not activated. Witness class org.springframework.beans.annotation.AnnotationBeanUtils does not exist. 
+WARN 2025-09-26 03:46:34.774 main AbstractClassEnhancePluginDefine : enhance class org.springframework.boot.autoconfigure.web.servlet.error.BasicErrorController by plugin org.apache.skywalking.apm.plugin.spring.mvc.v3.define.ControllerInstrumentation is not activated. Witness class org.springframework.web.servlet.view.xslt.AbstractXsltView does not exist. 
+WARN 2025-09-26 03:46:34.774 main AbstractClassEnhancePluginDefine : enhance class org.springframework.boot.autoconfigure.web.servlet.error.BasicErrorController by plugin org.apache.skywalking.apm.plugin.spring.mvc.v4.define.ControllerInstrumentation is not activated. Witness class org.springframework.cache.interceptor.DefaultKeyGenerator does not exist. 
+WARN 2025-09-26 03:46:34.774 main AbstractClassEnhancePluginDefine : enhance class org.springframework.boot.autoconfigure.web.servlet.error.BasicErrorController by plugin org.apache.skywalking.apm.plugin.spring.mvc.v4.define.ControllerForLowVersionInstrumentation is not activated. Witness class org.springframework.cache.interceptor.DefaultKeyGenerator does not exist. 
+WARN 2025-09-26 03:46:34.774 main AbstractClassEnhancePluginDefine : enhance class org.springframework.boot.autoconfigure.web.servlet.error.BasicErrorController by plugin org.apache.skywalking.apm.plugin.spring.mvc.v5.define.ControllerInstrumentation is not activated. Witness class org.springframework.beans.annotation.AnnotationBeanUtils does not exist. 
+WARN 2025-09-26 03:46:34.774 main AbstractClassEnhancePluginDefine : enhance class org.springframework.boot.autoconfigure.web.servlet.error.BasicErrorController by plugin org.apache.skywalking.apm.plugin.spring.mvc.v5.define.reactive.ReactiveControllerInstrumentation is not activated. Witness class org.springframework.beans.annotation.AnnotationBeanUtils does not exist. 
+WARN 2025-09-26 03:47:07.461 main AbstractClassEnhancePluginDefine : enhance class org.apache.catalina.core.StandardHostValve by plugin org.apache.skywalking.apm.plugin.tomcat78x.define.TomcatInstrumentation is not activated. Witness class javax.servlet.http.HttpServletResponse does not exist. 
+WARN 2025-09-26 03:47:07.920 main AbstractClassEnhancePluginDefine : enhance class com.mysql.cj.jdbc.NonRegisteringDriver by plugin org.apache.skywalking.apm.plugin.jdbc.mysql.v6.define.CacheIpsDriverInstrumentation is not activated. Witness class com.mysql.cj.api.MysqlConnection does not exist. 
+WARN 2025-09-26 03:47:08.098 main AbstractClassEnhancePluginDefine : enhance class com.mysql.cj.jdbc.ConnectionImpl by plugin org.apache.skywalking.apm.plugin.jdbc.mysql.v6.define.ConnectionInstrumentation is not activated. Witness class com.mysql.cj.api.MysqlConnection does not exist. 
+WARN 2025-09-26 03:47:08.098 main AbstractClassEnhancePluginDefine : enhance class com.mysql.cj.jdbc.ConnectionImpl by plugin org.apache.skywalking.apm.plugin.jdbc.mysql.v6.define.ConnectionImplCreateInstrumentation is not activated. Witness class com.mysql.cj.api.MysqlConnection does not exist. 
+WARN 2025-09-26 03:47:08.346 main AbstractClassEnhancePluginDefine : enhance class com.mysql.cj.jdbc.StatementImpl by plugin org.apache.skywalking.apm.plugin.jdbc.mysql.v6.define.StatementInstrumentation is not activated. Witness class com.mysql.cj.api.MysqlConnection does not exist. 
+WARN 2025-09-26 03:47:08.372 main AbstractClassEnhancePluginDefine : enhance class com.mysql.cj.jdbc.ServerPreparedStatement by plugin org.apache.skywalking.apm.plugin.jdbc.mysql.v6.define.PreparedStatementInstrumentation is not activated. Witness class com.mysql.cj.api.MysqlConnection does not exist. 
+WARN 2025-09-26 03:47:08.372 main AbstractClassEnhancePluginDefine : enhance class com.mysql.cj.jdbc.ServerPreparedStatement by plugin org.apache.skywalking.apm.plugin.jdbc.mysql.v6.define.PreparedStatementSetterInstrumentation is not activated. Witness class com.mysql.cj.api.MysqlConnection does not exist. 
+WARN 2025-09-26 03:47:08.372 main AbstractClassEnhancePluginDefine : enhance class com.mysql.cj.jdbc.ServerPreparedStatement by plugin org.apache.skywalking.apm.plugin.jdbc.mysql.v6.define.PreparedStatementIgnoredSetterInstrumentation is not activated. Witness class com.mysql.cj.api.MysqlConnection does not exist. 
+WARN 2025-09-26 03:47:08.372 main AbstractClassEnhancePluginDefine : enhance class com.mysql.cj.jdbc.ServerPreparedStatement by plugin org.apache.skywalking.apm.plugin.jdbc.mysql.v6.define.PreparedStatementNullSetterInstrumentation is not activated. Witness class com.mysql.cj.api.MysqlConnection does not exist. 
+WARN 2025-09-26 03:47:24.648 main AbstractClassEnhancePluginDefine : enhance class org.springframework.web.method.HandlerMethod by plugin org.apache.skywalking.apm.plugin.spring.mvc.v3.define.HandlerMethodInstrumentation is not activated. Witness class org.springframework.web.servlet.view.xslt.AbstractXsltView does not exist. 
+WARN 2025-09-26 03:47:24.648 main AbstractClassEnhancePluginDefine : enhance class org.springframework.web.method.HandlerMethod by plugin org.apache.skywalking.apm.plugin.spring.mvc.v4.define.HandlerMethodInstrumentation is not activated. Witness class org.springframework.cache.interceptor.DefaultKeyGenerator does not exist. 
+WARN 2025-09-26 03:47:24.648 main AbstractClassEnhancePluginDefine : enhance class org.springframework.web.method.HandlerMethod by plugin org.apache.skywalking.apm.plugin.spring.mvc.v5.define.HandlerMethodInstrumentation is not activated. Witness class org.springframework.beans.annotation.AnnotationBeanUtils does not exist. 
+WARN 2025-09-26 03:47:24.653 main AbstractClassEnhancePluginDefine : enhance class org.springframework.web.method.support.InvocableHandlerMethod by plugin org.apache.skywalking.apm.plugin.spring.mvc.v3.define.InvocableHandlerInstrumentation is not activated. Witness class org.springframework.web.servlet.view.xslt.AbstractXsltView does not exist. 
+WARN 2025-09-26 03:47:24.653 main AbstractClassEnhancePluginDefine : enhance class org.springframework.web.method.support.InvocableHandlerMethod by plugin org.apache.skywalking.apm.plugin.spring.mvc.v4.define.InvocableHandlerInstrumentation is not activated. Witness class org.springframework.cache.interceptor.DefaultKeyGenerator does not exist. 

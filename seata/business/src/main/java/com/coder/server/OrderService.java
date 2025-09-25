@@ -8,5 +8,5 @@ import org.springframework.web.bind.annotation.RequestBody;
 @FeignClient(value = "seata-order", path = "order")
 public interface OrderService {
     @PostMapping
-     Itemorder reduceStock(@RequestBody Itemorder itemorder);
+    Itemorder reduceStock(@RequestBody Itemorder itemorder);
 }

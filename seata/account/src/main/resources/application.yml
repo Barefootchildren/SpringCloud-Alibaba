@@ -2,30 +2,37 @@ server:
   port: 7778
 
 spring:
+  application:
+    name: seata-account
   datasource:
     url: jdbc:mysql://localhost:3306/account
     username: root
     password: root
     driver-class-name: com.mysql.cj.jdbc.Driver
-  application:
-    name: seata-account
   cloud:
     nacos:
       discovery:
+        server-addr: 192.168.0.18:8848
         group: SEATA_GROUP
-        server-addr: localhost:8848
         username: nacos
         password: nacos
+
+seata:
+  application-id: seata-account
+  tx-service-group: default_tx_group
+  enable-auto-data-source-proxy: true
+  registry:
+    type: nacos
+    nacos:
+      server-addr: 192.168.0.18:8848
+      group: SEATA_GROUP
+      namespace: ""
+      username: nacos
+      password: nacos
+  service:
+    vgroup-mapping:
+      default_tx_group: default
 
 mybatis-plus:
   configuration:
     log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
-
-seata:
-  tx-service-group: default_tx_group
-  service:
-    vgroup-mapping:
-      default_tx_group: default
-    grouplist:
-      default: 127.0.0.1:8091
-

@@ -1,0 +1,44 @@
+spring:
+  application:
+    name: gateway_sentinel_factory
+  cloud:
+    nacos:
+      discovery:
+        server-addr: localhost:8848
+        username: nacos
+        password: nacos
+    gateway:
+      routes:
+        - id: filter_route
+          uri: lb://consumer-service-nacos
+          predicates:
+            - Path=/consumer/**
+          filters:
+            - StripPrefix=1
+          metadata:
+            cors:
+              allowedOrigins: "*"
+              allowedMethods:
+                - GET
+                - POST
+                - PUT
+                - DELETE
+              allowedHeaders: "*"
+              maxAge: 3600
+    sentinel:
+      transport:
+        # Sentinel 控制台地址
+        dashboard: localhost:8080
+        # 默认 8719 端口，如果被占用会依次加 1
+        port: 8719
+      eager: false # 服务启动就建立连接
+#      scg:
+#        fallback:
+#          #mode: redirect
+#          #redirect: https://www.baidu.com
+#          mode: response
+#          response-status: 429
+#          content-type: application/json
+#          response-body: '{"status":429,"msg":"请求过于频繁"}'
+server:
+  port: 7006

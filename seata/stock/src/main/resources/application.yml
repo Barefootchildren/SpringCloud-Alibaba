@@ -2,27 +2,37 @@ server:
   port: 7777
 
 spring:
+  application:
+    name: seata-stock
   datasource:
     url: jdbc:mysql://localhost:3306/stock
     username: root
     password: root
     driver-class-name: com.mysql.cj.jdbc.Driver
-  application:
-    name: seata-stock
   cloud:
     nacos:
       discovery:
+        server-addr: 192.168.0.18:8848   # 建议用可达IP，不用 localhost
         group: SEATA_GROUP
-        server-addr: localhost:8848
         username: nacos
         password: nacos
+
 seata:
+  application-id: seata-stock             # 可省略，默认取 spring.application.name
   tx-service-group: default_tx_group
+  enable-auto-data-source-proxy: true     # ★ RM 必开
+  registry:
+    type: nacos                           # ★ 统一走 Nacos
+    nacos:
+      server-addr: 192.168.0.18:8848
+      group: SEATA_GROUP
+      namespace: ""                       # 如有命名空间就填
+      username: nacos
+      password: nacos
   service:
     vgroup-mapping:
-      default_tx_group: default
-    grouplist:
-      default: 127.0.0.1:8091
+      default_tx_group: default           # 映射到服务端集群名 default
+
 mybatis-plus:
   configuration:
     log-impl: org.apache.ibatis.logging.stdout.StdOutImpl

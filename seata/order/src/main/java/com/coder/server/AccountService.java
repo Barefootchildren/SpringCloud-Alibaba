@@ -8,5 +8,5 @@ import org.springframework.web.bind.annotation.PutMapping;
 @FeignClient(value = "seata-account", path = "account")
 public interface AccountService {
     @PutMapping("/{userId}/{money}")
-     Account pay(@PathVariable Integer userId, @PathVariable Integer money);
+    Account pay(@PathVariable Integer userId, @PathVariable Integer money);
 }

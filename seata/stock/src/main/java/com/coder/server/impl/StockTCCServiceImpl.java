@@ -46,8 +46,8 @@ public class StockTCCServiceImpl extends ServiceImpl<StockFreezeMapper, StockFre
     @Override
     public boolean confirm(BusinessActionContext context) {
         String xid = context.getXid();
-        return stockFreezeMapper.deleteById(xid)>1;
-
+        int i = stockFreezeMapper.deleteById(xid);
+        return i>0;
     }
 
     @Override

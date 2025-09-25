@@ -2,20 +2,39 @@ server:
   port: 7780
 
 spring:
+  mail:
+    host: smtp.126.com
+    port: 25
+    username:
+    password:
+    properties:
+      mail:
+        smtp:
+          auth: true
+          starttls:
+            enable: true
+            required: true
   application:
     name: seata-business
   cloud:
     nacos:
       discovery:
+        server-addr: 192.168.0.18:8848
         group: SEATA_GROUP
-        server-addr: localhost:8848
         username: nacos
         password: nacos
 
 seata:
+  application-id: seata-business
   tx-service-group: default_tx_group
+  registry:
+    type: nacos
+    nacos:
+      server-addr: 192.168.0.18:8848
+      group: SEATA_GROUP
+      namespace: ""
+      username: nacos
+      password: nacos
   service:
     vgroup-mapping:
       default_tx_group: default
-    grouplist:
-      default: 127.0.0.1:8091

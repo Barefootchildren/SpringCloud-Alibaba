@@ -9,6 +9,8 @@ import org.springframework.web.bind.annotation.PutMapping;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
+import java.util.concurrent.TimeUnit;
+
 @RestController
 @RequestMapping("/stock")
 public class StockController {
@@ -18,6 +20,11 @@ public class StockController {
     private StockTCCService stockTCCService;
     @PutMapping("/{itemId}/{itemNum}")
     public Stock reduceStock(@PathVariable Integer itemId, @PathVariable Integer itemNum){
+        try {
+            TimeUnit.SECONDS.sleep(3);
+        } catch (InterruptedException e) {
+            throw new RuntimeException(e);
+        }
         return stockTCCService.prepare(itemId, itemNum);
     }
 /*    AT模式的分布式事务

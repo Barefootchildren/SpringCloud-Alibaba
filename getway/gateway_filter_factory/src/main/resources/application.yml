@@ -33,6 +33,16 @@ spring:
             #- AddRequestHeadersIfNotPresent=X-Request-Id:123,X-Request-Id:456
             #- AddRequestHeadersIfNotPresent=X-Request-NotNum:aaa
             - StripPrefix=1
+          metadata:
+            cors:
+              allowedOrigins: "*"
+              allowedMethods:
+                - GET
+                - POST
+                - PUT
+                - DELETE
+              allowedHeaders: "*"
+              maxAge: 3600
   data:
     redis:
       host: localhost
